@@ -1,0 +1,146 @@
+:is(.algo-home, .algo-guide) {
+  --file-line-width: 850px;
+  --h1-size: 1.65em;
+  --h2-size: 1.2em;
+  --h3-size: 1.06em;
+  --link-color: light-dark(#116760, #74dfca);
+  --link-color-hover: light-dark(#094340, #aff5df);
+  --link-decoration: none;
+  --link-decoration-hover: underline;
+}
+:is(.algo-home, .algo-guide) .inline-title,
+:is(.algo-home, .algo-guide).markdown-preview-view .metadata-container,
+.algo-home .internal-query-header {
+  display: none;
+}
+.algo-home {
+  --heading-spacing: 1.5rem;
+  --p-spacing: 0.85rem;
+}
+.algo-home .internal-query {
+  border: 0;
+  padding: 0;
+}
+.callout[data-callout="algo-hero"] {
+  --callout-icon: lucide-network;
+  --callout-color: 146, 243, 212;
+  --bold-color: white;
+  position: relative;
+  isolation: isolate;
+  padding: 24px 28px;
+  border: none;
+  border-radius: 18px;
+  background: linear-gradient(120deg, #102438 15%, #11454f 80%, #126161);
+}
+.callout[data-callout="algo-hero"]::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 48%;
+  z-index: -1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 160'%3E%3Cdefs%3E%3Cpattern id='dots' width='16' height='16' patternUnits='userSpaceOnUse'%3E%3Ccircle cx='1' cy='1' r='1' fill='%239efce9' opacity='.22'/%3E%3C/pattern%3E%3C/defs%3E%3Cpath fill='url(%23dots)' d='M0 0h340v160H0z'/%3E%3Cg stroke='%2380dccc' stroke-width='1.5' fill='%23113944'%3E%3Cpath d='M83 124l37-47 38 47m-38-47 75-48 75 48-38 47m38-47 38 47' fill='none'/%3E%3Cpath d='M195 29l75 48-38 47' fill='none' stroke='%23ffd391' stroke-width='3'/%3E%3Ccircle cx='83' cy='124' r='7'/%3E%3Ccircle cx='120' cy='77' r='9'/%3E%3Ccircle cx='158' cy='124' r='7'/%3E%3Ccircle cx='308' cy='124' r='7'/%3E%3Cg fill='%23ffd391' stroke='%23123142' stroke-width='4'%3E%3Ccircle cx='195' cy='29' r='12'/%3E%3Ccircle cx='270' cy='77' r='11'/%3E%3Ccircle cx='232' cy='124' r='10'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")
+    right center/contain no-repeat;
+  mask-image: linear-gradient(90deg, transparent, black 26%);
+}
+.callout[data-callout="algo-hero"] .callout-title {
+  font: 600 12px/1.6 var(--font-monospace);
+  letter-spacing: 0.14em;
+}
+.callout[data-callout="algo-hero"] p {
+  margin: 0;
+}
+.callout[data-callout="algo-hero"] strong {
+  display: block;
+  font-size: 1.95em;
+  margin: 0.3em 0 0.55em;
+}
+.callout[data-callout="algo-hero"] a.internal-link {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 16px;
+  color: #f5ffff;
+  font-size: 0.85em;
+  border: 1px solid #84dace77;
+}
+.callout[data-callout="algo-hero"] a.internal-link:first-child {
+  background: #a4efdb;
+  color: #102b36;
+  font-weight: 600;
+}
+.callout[data-callout="algo-hero"] a.internal-link:hover {
+  background: #faffff;
+  color: #133849;
+}
+.callout:is([data-callout="algo-topic"], [data-callout="algo-link"]) {
+  --callout-icon: lucide-git-fork;
+  --callout-color: 24, 152, 142;
+  padding: 16px 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(var(--callout-color), 0.23);
+  background-color: rgba(var(--callout-color), 0.055);
+}
+.callout[data-callout-metadata="blue"] {
+  --callout-icon: lucide-scan-search;
+  --callout-color: 68, 128, 196;
+}
+.callout[data-callout-metadata="violet"] {
+  --callout-icon: lucide-layers;
+  --callout-color: 144, 107, 197;
+}
+.callout[data-callout-metadata="gold"] {
+  --callout-icon: lucide-sigma;
+  --callout-color: 196, 126, 35;
+}
+.callout[data-callout-metadata="rose"] {
+  --callout-icon: lucide-braces;
+  --callout-color: 201, 91, 116;
+}
+.algo-home .callout-title-inner a.internal-link {
+  font-size: 1.08em;
+  color: var(--text-normal);
+}
+.algo-home :is([data-callout="algo-topic"], [data-callout="algo-link"]) p {
+  margin: 0.32em 0 0;
+  font-size: 0.94em;
+}
+.algo-guide .image-embed img {
+  border-radius: 6px;
+}
+.algo-guide table {
+  font-size: 0.93em;
+}
+@media (max-width: 600px) {
+  .callout[data-callout="algo-hero"] {
+    padding: 18px;
+  }
+  .callout[data-callout="algo-hero"]::after {
+    opacity: 0.35;
+  }
+}
+.algo-home .metadata-container {
+  display: none !important;
+}
+.callout[data-callout="algo-hero"] .callout-title {
+  color: #a4efdb;
+}
+.callout[data-callout="algo-hero"] .callout-icon {
+  color: #a4efdb;
+}
+.callout[data-callout="algo-hero"] .callout-title-inner {
+  color: #a4efdb;
+}
+.algo-home .callout[data-callout-metadata="blue"] {
+  --callout-icon: lucide-scan-search;
+  --callout-color: 68, 128, 196;
+}
+.algo-home .callout[data-callout-metadata="violet"] {
+  --callout-icon: lucide-layers;
+  --callout-color: 144, 107, 197;
+}
+.algo-home .callout[data-callout-metadata="gold"] {
+  --callout-icon: lucide-sigma;
+  --callout-color: 196, 126, 35;
+}
+.algo-home .callout[data-callout-metadata="rose"] {
+  --callout-icon: lucide-braces;
+  --callout-color: 201, 91, 116;
+}

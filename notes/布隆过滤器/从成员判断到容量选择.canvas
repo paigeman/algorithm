@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "000000000000d000",
+      "type": "file",
+      "file": "布隆过滤器/成员判断与误报.md",
+      "x": 0,
+      "y": 0,
+      "width": 450,
+      "height": 348,
+      "color": "4",
+      "subpath": "#只要有一位是零就能排除"
+    },
+    {
+      "id": "000000000000d001",
+      "type": "file",
+      "file": "布隆过滤器/布隆过滤器的假正率.md",
+      "x": 710,
+      "y": 0,
+      "width": 450,
+      "height": 348,
+      "color": "4",
+      "subpath": "#两个比例的分母不同"
+    },
+    {
+      "id": "000000000000d002",
+      "type": "file",
+      "file": "布隆过滤器/布隆过滤器的容量与映射次数.md",
+      "x": 1420,
+      "y": 0,
+      "width": 450,
+      "height": 348,
+      "color": "4",
+      "subpath": "#在检查更多位和更快填满之间取舍"
+    },
+    {
+      "id": "000000000000d003",
+      "type": "file",
+      "file": "布隆过滤器/用 BitSet 实现布隆过滤器.md",
+      "x": 1420,
+      "y": 525,
+      "width": 450,
+      "height": 348,
+      "color": "5",
+      "subpath": "#顺着项目代码看一次读写"
+    },
+    {
+      "id": "000000000000d004",
+      "type": "file",
+      "file": "布隆过滤器/Guava 与 Redis 布隆过滤器.md",
+      "x": 710,
+      "y": 525,
+      "width": 450,
+      "height": 348,
+      "color": "5",
+      "subpath": "#进程内的 Guava"
+    }
+  ],
+  "edges": [
+    {
+      "id": "0000000000b0d001",
+      "fromNode": "000000000000d000",
+      "fromSide": "right",
+      "toNode": "000000000000d001",
+      "toSide": "left",
+      "label": "为什么误报",
+      "color": "4"
+    },
+    {
+      "id": "0000000000b0d002",
+      "fromNode": "000000000000d001",
+      "fromSide": "right",
+      "toNode": "000000000000d002",
+      "toSide": "left",
+      "label": "选择参数",
+      "color": "4"
+    },
+    {
+      "id": "0000000000b0d003",
+      "fromNode": "000000000000d002",
+      "fromSide": "bottom",
+      "toNode": "000000000000d003",
+      "toSide": "top",
+      "label": "检查下标",
+      "color": "5"
+    },
+    {
+      "id": "0000000000b0d004",
+      "fromNode": "000000000000d003",
+      "fromSide": "left",
+      "toNode": "000000000000d004",
+      "toSide": "right",
+      "label": "换用现成实现",
+      "color": "5"
+    }
+  ]
+}

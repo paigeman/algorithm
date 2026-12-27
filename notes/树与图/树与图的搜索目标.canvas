@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "0000000000007000",
+      "type": "file",
+      "file": "树与图/深搜与广搜.md",
+      "x": 0,
+      "y": 0,
+      "width": 450,
+      "height": 348,
+      "color": "4",
+      "subpath": "#需要哪一种顺序"
+    },
+    {
+      "id": "0000000000007001",
+      "type": "file",
+      "file": "树与图/回溯与剪枝.md",
+      "x": 710,
+      "y": 0,
+      "width": 450,
+      "height": 348,
+      "color": "4",
+      "subpath": "#访问标记属于当前路径"
+    },
+    {
+      "id": "0000000000007002",
+      "type": "file",
+      "file": "树与图/Morris 遍历.md",
+      "x": 1420,
+      "y": 0,
+      "width": 450,
+      "height": 348,
+      "color": "4",
+      "subpath": "#临时线索"
+    },
+    {
+      "id": "0000000000007003",
+      "type": "file",
+      "file": "树与图/倍增与第 k 个祖先.md",
+      "x": 1420,
+      "y": 525,
+      "width": 450,
+      "height": 348,
+      "color": "5",
+      "subpath": "#先跳 8，再跳 4 和 1"
+    },
+    {
+      "id": "0000000000007004",
+      "type": "file",
+      "file": "树与图/并查集与岛屿计数.md",
+      "x": 710,
+      "y": 525,
+      "width": 450,
+      "height": 348,
+      "color": "5",
+      "subpath": "#父指针指向集合代表"
+    },
+    {
+      "id": "0000000000007005",
+      "type": "file",
+      "file": "树与图/欧拉路与逐步插入回路.md",
+      "x": 0,
+      "y": 525,
+      "width": 450,
+      "height": 348,
+      "color": "5",
+      "subpath": "#先选起点"
+    }
+  ],
+  "edges": [
+    {
+      "id": "0000000000b07001",
+      "fromNode": "0000000000007000",
+      "fromSide": "right",
+      "toNode": "0000000000007001",
+      "toSide": "left",
+      "label": "枚举路径",
+      "color": "4"
+    },
+    {
+      "id": "0000000000b07002",
+      "fromNode": "0000000000007001",
+      "fromSide": "right",
+      "toNode": "0000000000007002",
+      "toSide": "left",
+      "label": "树上返回",
+      "color": "4"
+    },
+    {
+      "id": "0000000000b07003",
+      "fromNode": "0000000000007002",
+      "fromSide": "bottom",
+      "toNode": "0000000000007003",
+      "toSide": "top",
+      "label": "向上跳转",
+      "color": "5"
+    },
+    {
+      "id": "0000000000b07004",
+      "fromNode": "0000000000007003",
+      "fromSide": "left",
+      "toNode": "0000000000007004",
+      "toSide": "right",
+      "label": "父指针用途",
+      "color": "5"
+    },
+    {
+      "id": "0000000000b07005",
+      "fromNode": "0000000000007004",
+      "fromSide": "left",
+      "toNode": "0000000000007005",
+      "toSide": "right",
+      "label": "连通与用边",
+      "color": "5"
+    }
+  ]
+}

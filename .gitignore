@@ -1,2 +1,9 @@
 /.idea
 /.fleet
+/.agent-tmp/
+
+# Local Obsidian settings and open panes
+/notes/.obsidian/app.json
+/notes/.obsidian/core-plugins.json
+/notes/.obsidian/graph.json
+/notes/.obsidian/workspace*.json

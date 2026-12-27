@@ -1,0 +1,76 @@
+{
+  "nodes": [
+    {
+      "id": "000000000000b000",
+      "type": "file",
+      "file": "整数与位运算/整数中点与向上取整.md",
+      "x": 0,
+      "y": 0,
+      "width": 450,
+      "height": 348,
+      "color": "4",
+      "subpath": "#中点先求差"
+    },
+    {
+      "id": "000000000000b001",
+      "type": "file",
+      "file": "整数与位运算/二进制位操作.md",
+      "x": 710,
+      "y": 0,
+      "width": 450,
+      "height": 348,
+      "color": "4",
+      "subpath": "#从右边第 0 位算起"
+    },
+    {
+      "id": "000000000000b002",
+      "type": "file",
+      "file": "整数与位运算/异或与缺失数字.md",
+      "x": 1420,
+      "y": 0,
+      "width": 450,
+      "height": 348,
+      "color": "4",
+      "subpath": "#给输入补上一整套编号"
+    },
+    {
+      "id": "000000000000b003",
+      "type": "file",
+      "file": "整数与位运算/交换两个数.md",
+      "x": 1420,
+      "y": 525,
+      "width": 450,
+      "height": 348,
+      "color": "5"
+    }
+  ],
+  "edges": [
+    {
+      "id": "0000000000b0b001",
+      "fromNode": "000000000000b000",
+      "fromSide": "right",
+      "toNode": "000000000000b001",
+      "toSide": "left",
+      "label": "二进制表示",
+      "color": "4"
+    },
+    {
+      "id": "0000000000b0b002",
+      "fromNode": "000000000000b001",
+      "fromSide": "right",
+      "toNode": "000000000000b002",
+      "toSide": "left",
+      "label": "成对消去",
+      "color": "4"
+    },
+    {
+      "id": "0000000000b0b003",
+      "fromNode": "000000000000b002",
+      "fromSide": "bottom",
+      "toNode": "000000000000b003",
+      "toSide": "top",
+      "label": "原地交换",
+      "color": "5"
+    }
+  ]
+}

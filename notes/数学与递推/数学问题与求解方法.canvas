@@ -1,0 +1,156 @@
+{
+  "nodes": [
+    {
+      "id": "000000000000a000",
+      "type": "file",
+      "file": "数学与递推/网格路径与组合计数.md",
+      "x": 0,
+      "y": 0,
+      "width": 450,
+      "height": 348,
+      "color": "4"
+    },
+    {
+      "id": "000000000000a001",
+      "type": "file",
+      "file": "数学与递推/数根与模九.md",
+      "x": 710,
+      "y": 0,
+      "width": 450,
+      "height": 348,
+      "color": "4",
+      "subpath": "#反复相加保持余数"
+    },
+    {
+      "id": "000000000000a002",
+      "type": "file",
+      "file": "数学与递推/最大公约数与最小公倍数.md",
+      "x": 1420,
+      "y": 0,
+      "width": 450,
+      "height": 348,
+      "color": "4",
+      "subpath": "#用余数替换较大的数"
+    },
+    {
+      "id": "000000000000a003",
+      "type": "file",
+      "file": "数学与递推/试除法与埃氏筛.md",
+      "x": 1420,
+      "y": 525,
+      "width": 450,
+      "height": 348,
+      "color": "5",
+      "subpath": "#单个整数先找小因子"
+    },
+    {
+      "id": "000000000000a004",
+      "type": "file",
+      "file": "数学与递推/最少完全平方数.md",
+      "x": 710,
+      "y": 525,
+      "width": 450,
+      "height": 348,
+      "color": "5",
+      "subpath": "#两个定理分工不同"
+    },
+    {
+      "id": "000000000000a005",
+      "type": "file",
+      "file": "数学与递推/牛顿迭代与平方根.md",
+      "x": 0,
+      "y": 525,
+      "width": 450,
+      "height": 348,
+      "color": "5",
+      "subpath": "#把曲线局部换成直线"
+    },
+    {
+      "id": "000000000000a006",
+      "type": "file",
+      "file": "数学与递推/快速幂.md",
+      "x": 0,
+      "y": 1050,
+      "width": 450,
+      "height": 348,
+      "color": "6",
+      "subpath": "#把 13 拆为 8、4、1"
+    },
+    {
+      "id": "000000000000a007",
+      "type": "file",
+      "file": "数学与递推/矩阵快速幂与线性递推.md",
+      "x": 710,
+      "y": 1050,
+      "width": 450,
+      "height": 348,
+      "color": "6",
+      "subpath": "#找到不随步数改变的转移"
+    }
+  ],
+  "edges": [
+    {
+      "id": "0000000000b0a001",
+      "fromNode": "000000000000a000",
+      "fromSide": "right",
+      "toNode": "000000000000a001",
+      "toSide": "left",
+      "label": "按余数分类",
+      "color": "4"
+    },
+    {
+      "id": "0000000000b0a002",
+      "fromNode": "000000000000a001",
+      "fromSide": "right",
+      "toNode": "000000000000a002",
+      "toSide": "left",
+      "label": "整除关系",
+      "color": "4"
+    },
+    {
+      "id": "0000000000b0a003",
+      "fromNode": "000000000000a002",
+      "fromSide": "bottom",
+      "toNode": "000000000000a003",
+      "toSide": "top",
+      "label": "因子",
+      "color": "5"
+    },
+    {
+      "id": "0000000000b0a004",
+      "fromNode": "000000000000a003",
+      "fromSide": "left",
+      "toNode": "000000000000a004",
+      "toSide": "right",
+      "label": "平方因子",
+      "color": "5"
+    },
+    {
+      "id": "0000000000b0a005",
+      "fromNode": "000000000000a004",
+      "fromSide": "left",
+      "toNode": "000000000000a005",
+      "toSide": "right",
+      "label": "近似求根",
+      "color": "5"
+    },
+    {
+      "id": "0000000000b0a006",
+      "fromNode": "000000000000a005",
+      "fromSide": "bottom",
+      "toNode": "000000000000a006",
+      "toSide": "top",
+      "label": "重复平方",
+      "color": "6"
+    },
+    {
+      "id": "0000000000b0a007",
+      "fromNode": "000000000000a006",
+      "fromSide": "right",
+      "toNode": "000000000000a007",
+      "toSide": "left",
+      "label": "线性递推",
+      "color": "6"
+    }
+  ]
+}

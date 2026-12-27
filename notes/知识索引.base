@@ -1,0 +1,59 @@
+---
+filters:
+  and:
+    - file.ext == "md"
+    - 用途 != "导航"
+formulas:
+  updated: file.mtime.relative()
+properties:
+  file.name:
+    displayName: 笔记
+  file.folder:
+    displayName: 主题
+  note.用途:
+    displayName: 用途
+  formula.updated:
+    displayName: 更新时间
+views:
+  - type: table
+    name: 按主题浏览
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - 用途
+      - formula.updated
+    sort:
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 255
+      note.用途: 100
+      formula.updated: 135
+  - type: table
+    name: 最近更新
+    order:
+      - file.name
+      - 用途
+      - formula.updated
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 5
+    columnSize:
+      file.name: 255
+      note.用途: 100
+      formula.updated: 135
+  - type: table
+    name: 按用途浏览
+    groupBy:
+      property: 用途
+      direction: ASC
+    order:
+      - file.name
+      - file.folder
+      - formula.updated
+    sort:
+      - property: file.name
+        direction: ASC
